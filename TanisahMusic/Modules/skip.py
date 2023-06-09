@@ -35,7 +35,7 @@ async def skip_str(_, message: Message):
         await message.delete()
     except:
         pass
-    get = fallendb.get(message.chat.id)
+    get = tanisahdb.get(message.chat.id)
     if not get:
         try:
             await _clear_(message.chat.id)
