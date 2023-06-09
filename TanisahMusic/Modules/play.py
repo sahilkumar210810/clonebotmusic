@@ -34,7 +34,7 @@ from TanisahMusic.Helpers.errors import DurationLimitError
 from TanisahMusic.Helpers.gets import get_file_name, get_url
 from TanisahMusic.Helpers.inline import buttons
 from TanisahMusic.Helpers.queue import put
-from tanisahMusic.Helpers.thumbnails import gen_qthumb, gen_thumb
+from TanisahMusic.Helpers.thumbnails import gen_qthumb, gen_thumb
 
 
 @app.on_message(
