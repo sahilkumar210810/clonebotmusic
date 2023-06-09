@@ -1,4 +1,4 @@
-from TanisahMusic import fallendb
+from TanisahMusic import tanisahdb
 from TanisahMusic.Helpers import remove_active_chat
 
 
