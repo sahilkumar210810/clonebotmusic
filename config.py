@@ -13,8 +13,8 @@ DURATION_LIMIT = int(getenv("DURATION_LIMIT", "120"))
 
 OWNER_ID = int(getenv("OWNER_ID"))
 
-PING_IMG = getenv("PING_IMG", "")
-START_IMG = getenv("START_IMG", "")
+PING_IMG = getenv("PING_IMG", "https://telegra.ph/file/d94282b2b384e5484f07e.jpg")
+START_IMG = getenv("START_IMG", "https://telegra.ph/file/d94282b2b384e5484f07e.jpg")
 
 SESSION = getenv("SESSION", None)
 
@@ -24,4 +24,4 @@ SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "")
 SUDO_USERS = list(map(int, getenv("SUDO_USERS", "").split()))
 
 
-FAILED = ""
+FAILED = "https://telegra.ph/file/d94282b2b384e5484f07e.jpg"
