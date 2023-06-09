@@ -24,7 +24,7 @@ from pyrogram import filters
 from pyrogram.types import Message
 from pytgcalls.types import AudioPiped, HighQualityAudio
 
-from TanisahMusic import BOT_USERNAME, app, fallendb, pytgcalls
+from TanisahMusic import BOT_USERNAME, app, tanisahdb, pytgcalls
 from TanisahMusic.Helpers import _clear_, admin_check, buttons, close_key, gen_thumb
 
 
