@@ -50,7 +50,7 @@ app = Client(
 )
 
 app2 = Client(
-    "FallenAss",
+    "tanisahAss",
     api_id=config.API_ID,
     api_hash=config.API_HASH,
     session_string=str(config.SESSION),
@@ -62,12 +62,12 @@ SUDOERS = filters.user()
 SUNAME = config.SUPPORT_CHAT.split("me/")[1]
 
 
-async def fallen_startup():
+async def tanisah_startup():
     os.system("clear")
     LOGGER.info(
         "\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2523\u2605\x20\x46\x41\x4c\x4c\x45\x4e\x20\x4d\x55\x53\x49\x43\x20\x42\x4f\x54\x20\u2605\n\u2517\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u251b"
     )
-    global BOT_ID, BOT_NAME, BOT_USERNAME, BOT_MENTION, fallendb
+    global BOT_ID, BOT_NAME, BOT_USERNAME, BOT_MENTION, tanisahdb
     global ASS_ID, ASS_NAME, ASS_USERNAME, ASS_MENTION, SUDOERS
 
     await app.start()
