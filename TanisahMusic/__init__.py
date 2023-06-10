@@ -105,7 +105,7 @@ async def tanisah_startup():
     elif int(ANON) not in config.SUDO_USERS:
         SUDOERS.add(int(ANON))
 
-    fallendb = {}
+    tanisahdb = {}
     LOGGER.info(
         "[•] \x4c\x6f\x63\x61\x6c\x20\x44\x61\x74\x61\x62\x61\x73\x65\x20\x49\x6e\x69\x74\x69\x61\x6c\x69\x7a\x65\x64\x2e\x2e\x2e"
     )
@@ -115,4 +115,4 @@ async def tanisah_startup():
     )
 
 
-asyncio.get_event_loop().run_until_complete(fallen_startup())
+asyncio.get_event_loop().run_until_complete(tanisah_startup())
