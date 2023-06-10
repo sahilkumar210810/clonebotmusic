@@ -35,15 +35,15 @@ StartTime = time.time()
 logging.basicConfig(
     format="[%(asctime)s - %(levelname)s] - %(name)s - %(message)s",
     datefmt="%d-%b-%y %H:%M:%S",
-    handlers=[logging.FileHandler("fallenlogs.txt"), logging.StreamHandler()],
+    handlers=[logging.FileHandler("tanisahlogs.txt"), logging.StreamHandler()],
     level=logging.INFO,
 )
 logging.getLogger("pyrogram").setLevel(logging.ERROR)
 logging.getLogger("pytgcalls").setLevel(logging.ERROR)
-LOGGER = logging.getLogger("FallenMusic")
+LOGGER = logging.getLogger("TanisahMusic")
 
 app = Client(
-    "FallenMusic",
+    "TanisahMusic",
     config.API_ID,
     config.API_HASH,
     bot_token=config.BOT_TOKEN,
