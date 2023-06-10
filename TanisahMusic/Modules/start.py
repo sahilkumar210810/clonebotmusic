@@ -3,7 +3,11 @@ from pyrogram.enums import ChatType, ParseMode
 from pyrogram.types import InlineKeyboardButton, InlineKeyboardMarkup, Message
 from youtubesearchpython.__future__ import VideosSearch
 
-import config
+from config import (
+  SUPPORT_CHAT,
+  START_IMG,
+  BOT_NAME,
+  )
 from TanisahMusic import BOT_MENTION, BOT_NAME, app
 from TanisahMusic.Helpers import gp_buttons, pm_buttons
 from TanisahMusic.Helpers.dossier import *
