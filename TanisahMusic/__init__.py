@@ -92,8 +92,8 @@ async def tanisah_startup():
     ASS_USERNAME = getme2.username
     ASS_MENTION = getme2.mention
     try:
-        await app2.join_chat("DevilsHeavenMF")
-        await app2.join_chat("FallenAssociation")
+        await app2.join_chat("INSPIRING_QUOTESS")
+        await app2.join_chat("himu_ka_world")
     except:
         pass
 
