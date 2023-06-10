@@ -37,7 +37,7 @@ app2 = Client(
 pytgcalls = PyTgCalls(app2)
 
 SUDOERS = filters.user()
-SUNAME = config.SUPPORT_CHAT.split("me/")[1]
+SUNAME = config.SUPPORT_CHAT.split("")[1]
 
 
 async def tanisah_startup():
