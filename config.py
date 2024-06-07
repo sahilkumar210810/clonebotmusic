@@ -18,7 +18,7 @@ START_IMG = getenv("START_IMG", "https://telegra.ph/file/c767851dd771ae6b0de75.j
 BOT_USERNAME = getenv("BOT_USERNAME","")
 SESSION = getenv("SESSION", None)
 
-SUPPORT_CHAT = getenv("SUPPORT_CHAT","")
+SUPPORT_CHAT = getenv("SUPPORT_CHAT","https://t.me/bot_bot_0821")
 SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/himu_ka_world")
 
 SUDO_USERS = list(map(int, getenv("SUDO_USERS", "").split()))
