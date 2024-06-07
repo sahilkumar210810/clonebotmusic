@@ -42,6 +42,11 @@
         "required": true
       },
       "SUPPORT_CHAT": {
+        "description": "Link of your telegram support channel. (Must pe public)",
+        "value": "",
+        "required": true
+      },
+      "SUPPORT_GROUP": {
         "description": "Link of your telegram support group. (Must pe public)",
         "value": "",
         "required": false
