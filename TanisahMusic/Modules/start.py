@@ -7,7 +7,7 @@ import config
 
 
 
-from TanisahMusic import BOT_MENTION, BOT_NAME, APP
+from TanisahMusic import BOT_MENTION, BOT_NAME, app
 from TanisahMusic.Helpers import gp_buttons, pm_buttons
 from TanisahMusic.Helpers.dossier import *
 
