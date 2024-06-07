@@ -36,7 +36,7 @@ async def ping_tanisah(_, message: Message):
             [
                 [
                     InlineKeyboardButton("❄ sᴜᴘᴘᴏʀᴛ ❄", url=config.SUPPORT_CHAT),
-                    ),
+    )
                 ],
             ]
         ),
