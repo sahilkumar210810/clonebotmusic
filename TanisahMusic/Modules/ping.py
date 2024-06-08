@@ -26,7 +26,7 @@ async def ping_tanisah(_, message: Message):
     await hmm.edit_text(
         f"""➻ ᴩᴏɴɢ : `{resp}ᴍs`
 
-<b><u>{BOT_NAME} /nsʏsᴛᴇᴍ sᴛᴀᴛs :</u></b>
+<b><u>{BOT_NAME} \nsʏsᴛᴇᴍ sᴛᴀᴛs :</u></b>
 
 ๏ **ᴜᴩᴛɪᴍᴇ :** {uptime}
 ๏ **ʀᴀᴍ :** {mem}
