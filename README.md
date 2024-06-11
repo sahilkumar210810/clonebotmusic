@@ -22,7 +22,7 @@
   <p align="center">
     A Telegram bot for music playback.
     <br />
-    <a href="https://telegram.me/TanisahMusicBot">Try it out</a>
+    <a href="https://telegram.me/Tanisah_Music_Bot">Try it out</a>
     ·
     <a href="https://github.com/yourusername/your-repo-name/issues">Report Bug</a>
     ·
