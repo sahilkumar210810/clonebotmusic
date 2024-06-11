@@ -55,7 +55,7 @@ async def tanisah_startup():
 
     getme = await app.get_me()
     BOT_ID = getme.id
-    BOT_NAME = getme.first_name
+    BOT_NAME = ᴛᴀɴɪsᴀʜ ᴍᴜsɪᴄ
     BOT_USERNAME = getme.username
     BOT_MENTION = getme.mention
 
