@@ -11,26 +11,52 @@
 
 
 
-# Tanisah Music Telegram Bot
+<!-- PROJECT LOGO -->
+<br />
+<p align="center">
+  <a href="https://github.com/yourusername/your-repo-name">
+    <img src="https://example.com/your-logo.png" alt="Logo" width="80" height="80">
+  </a>
 
-Tanisah Music, ek Telegram bot hai jo music playback ke liye banaya gaya hai. Is bot ke zariye aap Telegram par music ko play, pause, skip aur kai aur actions perform kar sakte hain.
+  <h3 align="center">Tanisah Music Telegram Bot</h3>
 
-## Kaise Use Karein
+  <p align="center">
+    A Telegram bot for music playback.
+    <br />
+    <a href="https://telegram.me/TanisahMusicBot">Try it out</a>
+    ·
+    <a href="https://github.com/yourusername/your-repo-name/issues">Report Bug</a>
+    ·
+    <a href="https://github.com/yourusername/your-repo-name/issues">Request Feature</a>
+  </p>
+</p>
 
-1. Telegram par @TanisahMusicBot ko search karein aur open karein.
-2. Bot ko start karein aur commands ka use karein:
-    - `/play <song name>`: Kisi bhi gaane ko play karein.
-    - `/pause`: Music ko pause karein.
-    - `/resume`: Music ko resume karein.
-    - `/skip`: Current song ko skip karein.
-    - `/stop`: Music playback ko stop karein.
+<!-- TABLE OF CONTENTS -->
+## Table of Contents
 
-## Contribution
+* [About the Project](#about-the-project)
+* [Getting Started](#getting-started)
+* [Usage](#usage)
+* [Contributing](#contributing)
+* [License](#license)
 
-Agar aap is project mein contribute karna chahte hain, to kar sakte hain. Fork karein aur apne changes ke liye pull request bhejein.
+<!-- ABOUT THE PROJECT -->
+## About The Project
 
-Fork karne ke liye yahan click karein: [Fork this repository](https://github.com/yourusername/your-repo-name/fork)
+Tanisah Music is a Telegram bot designed for seamless music playback within the Telegram app.
 
-## License
+<!-- GETTING STARTED -->
+## Getting Started
 
-This project is licensed under the [MIT License](LICENSE).
+To get a local copy up and running follow these simple steps.
+
+### Prerequisites
+
+* Node.js
+* Telegram Bot API Token
+
+### Installation
+
+1. Clone the repo
+   ```sh
+   git clone https://github.com/yourusername/your-repo-name.git
