@@ -66,7 +66,7 @@ async def tanisah_st(_, message: Message):
             await message.reply_text(
                 text=PM_START_TEXT.format(
                     message.from_user.first_name,
-                    BOT_NAME,
+                    BOT_MENTION,
                 ),
                 reply_markup=InlineKeyboardMarkup(pm_buttons),
             )
