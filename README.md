@@ -10,6 +10,10 @@
 
 
 
+# TANISAHMUSIC
+
+<p align="center"><a href="https://dashboard.heroku.com/new?template=https://github.com/sahilkumar210810/TANISAHMUSIC"> <img src="https://img.shields.io/badge/Deploy%20On%20Heroku-black?style=for-the-badge&logo=heroku" width="220" height="38.45"/></a></p>
+
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
@@ -22,7 +26,7 @@
   <p align="center">
     A Telegram bot for music playback.
     <br />
-    <a href="https://telegram.me/Tanisah_Music_Bot">Try it out</a>
+    <a href="https://telegram.me/Tanisah_Music_Bot"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="20" height="20" /> Try Now</a>
     ·
     <a href="https://github.com/yourusername/your-repo-name/issues">Report Bug</a>
     ·
@@ -59,3 +63,4 @@ To get a local copy up and running follow these simple steps.
 1. Clone the repo
    ```sh
    git clone https://github.com/yourusername/your-repo-name.git
+   
