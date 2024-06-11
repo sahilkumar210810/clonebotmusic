@@ -14,7 +14,7 @@
 <br />
 <p align="center">
   <a href="https://github.com/yourusername/your-repo-name">
-    <img src="https://telegra.ph/file/14e572e6564bb8f5e52b8.jpg" alt="Logo" width="1280" height="720">
+    <img src="https://telegra.ph/file/14e572e6564bb8f5e52b8.jpg" alt="Logo" width="720" height="520">
   </a>
 
   <h3 align="center">Tanisah Music Telegram Bot</h3>
