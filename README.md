@@ -27,7 +27,7 @@
     A Telegram bot for music playback.
     <br />
     <a href="https://telegram.me/Tanisah_Music_Bot" style="display: flex; align-items: center; justify-content: center;">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="40" height="40" style="margin-right: 8px;"/> TRY NOW
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="40" height="40" style="margin-right: 50px;"/> TRY NOW
     </a>
     ·
     <a href="https://github.com/yourusername/your-repo-name/issues">Report Bug</a>
