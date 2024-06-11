@@ -17,7 +17,7 @@
     <img src="https://telegra.ph/file/14e572e6564bb8f5e52b8.jpg" alt="Logo" width="820" height="380">
   </a>
 
-  <h3 align="center">Tanisah Music Telegram Bot</h3>
+  <h3 align="center">━━━━ ᴛᴀɴɪsᴀʜ ᴍᴜsɪᴄ ━━━━</h3>
 
   <p align="center">
     A Telegram bot for music playback.
